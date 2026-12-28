@@ -1,0 +1,2 @@
+7756ad588c5ae26757912db20872086bfa309b0b20547415b590c6cba6202d85  ChatFoxv0.3.2-win-x64-portable.zip
+93aeba9bf71afcbe62c88f0c35bc67f0ef552dcf794ad614fd3cd7ca1d6d3a6c  ChatFoxv0.3.2-win-x64.msi
