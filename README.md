@@ -4,7 +4,9 @@
 
 **Windows 10 / 11 x64 · 简体中文和 English · 永久免费**
 
-[查看已发布版本与下载](https://github.com/WANDERINGSTAR430/ChatFOX/releases) · [AI 接入与排错](CONNECTIONS.md) · [插件开发指南](PLUGINS.md) · [反馈问题](https://github.com/WANDERINGSTAR430/ChatFOX/issues)
+**[最新正式版 v1.0 · 下载与升级说明](https://github.com/WANDERINGSTAR430/ChatFOX/releases/tag/v1.0)** · [AI 接入与排错](CONNECTIONS.md) · [插件开发指南](PLUGINS.md) · [反馈问题](https://github.com/WANDERINGSTAR430/ChatFOX/issues)
+
+[便携版 ZIP](https://github.com/WANDERINGSTAR430/ChatFOX/releases/download/v1.0/ChatFOX-v1.0-win-x64-portable.zip) · [安装版 MSI](https://github.com/WANDERINGSTAR430/ChatFOX/releases/download/v1.0/ChatFOX-v1.0-win-x64.msi) · [SHA-256 校验值](checksums/v1.0-SHA256.txt) · [历史版本](https://github.com/WANDERINGSTAR430/ChatFOX/releases)
 
 感谢大家陪 ChatFOX 走到 1.0。软件还有一些小问题。往后很长一段时间里，我们会持续修复 Bug、优化体验、适配各家 AI 客户端的变化，逐步推出功能升级。欢迎在 [Issues](https://github.com/WANDERINGSTAR430/ChatFOX/issues) 告诉我们，哪一步让你卡住了，或者你希望接下来能用它做什么。
 
