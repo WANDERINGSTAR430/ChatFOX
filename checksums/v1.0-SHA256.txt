@@ -1,0 +1,2 @@
+7856f5df4c0322b4a5e0e9ffb1d3bfcf1b307bcd49e1fc2ee389cdec2d70517b  ChatFOX-v1.0-win-x64-portable.zip
+03789b2c6fb53fef1683484a835a5ef12a4ae588c31ac1049947101948c2d24f  ChatFOX-v1.0-win-x64.msi

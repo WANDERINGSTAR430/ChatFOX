@@ -1,0 +1,17 @@
+{
+  "format": "chatfox.plugins/1",
+  "items": [
+    {
+      "id": "stats",
+      "name": "聊天统计",
+      "name_en": "Chat statistics",
+      "source": "builtin"
+    },
+    {
+      "id": "keywords",
+      "name": "关键词提醒",
+      "name_en": "Keyword alerts",
+      "source": "builtin"
+    }
+  ]
+}
